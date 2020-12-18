@@ -1,0 +1,1 @@
+Hello, I was looking for a good symmetric encryption library and I wanted to ask if I inputted EC keys that it will work the same. It likely does not but it is worth to ask I think, thank you!
